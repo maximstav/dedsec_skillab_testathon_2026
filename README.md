@@ -4,6 +4,12 @@ This repository contains the complete testing artefact package submitted for the
 
 ---
 
+## 📊 Presentation
+
+Canva presentation: [View the presentation here](https://canva.link/85hevqzin7ear15)
+
+---
+
 ## Prerequisites
 
 | Tool       | Minimum Version | Purpose                          |
