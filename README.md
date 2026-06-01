@@ -1,10 +1,18 @@
-# SKILLAB Testathon — Testing Artefact Package
+# 🏆 1st Place Winner: SKILLAB Testathon — Testing Artefact Package
 
 This repository contains the complete testing artefact package submitted for the **SKILLAB Testathon**. It includes automated UI/E2E tests (Playwright), performance/load tests (k6), manual security testing scripts and evidence, manual functional test evidence, and consolidated bug reports.
 
 ---
 
-## 📊 Presentation
+## Achievement and Certificate
+
+Our team engineered a testing suite that identified 39 distinct defects, including Critical Insecure Direct Object Reference (IDOR) and Mass Assignment vulnerabilities, leading to a **First Place** victory overall out of all competing teams. 
+
+![SKILLAB Testathon First Place Certificate](./results_and_manual_testing/certificates.jpeg)
+
+---
+
+## Presentation
 
 Canva presentation: [View the presentation here](https://canva.link/85hevqzin7ear15)
 
